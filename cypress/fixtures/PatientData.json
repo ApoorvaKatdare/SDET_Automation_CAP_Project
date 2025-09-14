@@ -1,0 +1,197 @@
+{ "Patient": [
+
+    
+    {
+        "firstName": "Apoorva",
+        "lastName":  "Katdare",
+        "DOB": "28/11/1994", 
+        "gender" : "Female",
+        "upn": "@1234",
+        "type": "Online",
+        "address":
+        {
+            "addressType": "Home",
+            "streetAddress": "Street 1",
+            "suite": "Suit 1",
+            "city": "Pune",
+            "country": "India",
+            "state": "Maharashtra",
+            "postalCode": "411058"
+        }
+    },
+
+    {
+        "firstName": "Aditya",
+        "lastName":  "Datar",
+        "DOB": "10/09/1992",
+        "gender" : "Male",
+        "upn": "@1234",
+        "type": "Online",
+        "address":
+        {
+            "addressType": "Home",
+            "streetAddress": "Street 2",
+            "suite": "Suit 2",
+            "city": "Pune",
+            "country": "India",
+            "state": "Maharashtra",
+            "postalCode": "411059"
+        }
+    },
+
+    {
+        "firstName": "Shreyas",
+        "lastName":  "Khole",
+        "DOB": "05/10/1993",
+        "gender" : "Male",
+        "upn": "@1234",
+        "type": "Online",
+        "address":
+        {
+            "addressType": "Home",
+            "streetAddress": "Street 3",
+            "suite": "Suit 3",
+            "city": "Pune",
+            "country": "India",
+            "state": "Maharashtra",
+            "postalCode": "411060"
+        }
+    },
+
+    {
+        "firstName": "Aishwarya",
+        "lastName":  "Hire",
+        "DOB": "28/08/1995",
+        "gender" : "Female",
+        "upn": "@1234",
+        "type": "Online",
+        "address":
+        {
+            "addressType": "Home",
+            "streetAddress": "Street 4",
+            "suite": "Suit 4",
+            "city": "Pune",
+            "country": "India",
+            "state": "Maharashtra",
+            "postalCode": "411061"
+        }
+    },
+
+    {
+        "firstName": "Shruti",
+        "lastName":  "Jadhav",
+        "DOB": "11/11/1990",
+        "gender" : "Female",
+        "upn": "@1234",
+        "type": "Online",
+        "address":
+        {
+            "addressType": "Home",
+            "streetAddress": "Street 5",
+            "suite": "Suit 5",
+            "city": "Pune",
+            "country": "India",
+            "state": "Maharashtra",
+            "postalCode": "411058"
+        }
+    },
+
+    {
+        "firstName": "Tejas",
+        "lastName":  "Jadhav",
+        "DOB": "30/11/1992",
+        "gender" : "Male",
+        "upn": "@1234",
+        "type": "Online",
+        "address":
+        {
+            "addressType": "Home",
+            "streetAddress": "Street 6",
+            "suite": "Suit 6",
+            "city": "Pune",
+            "country": "India",
+            "state": "Maharashtra",
+            "postalCode": "411063"
+        }
+    },
+
+    {
+        "firstName": "Shreyas",
+        "lastName":  "Mahamuni",
+        "DOB": "28/04/1992",
+        "gender" : "Male",
+        "upn": "@1234",
+        "type": "Online",
+        "address":
+        {
+            "addressType": "Home",
+            "streetAddress": "Street 7",
+            "suite": "Suit 7",
+            "city": "Pune",
+            "country": "India",
+            "state": "Maharashtra",
+            "postalCode": "411068"
+        }
+    },
+
+    {
+        "firstName": "Soniya",
+        "lastName":  "Mahamuni",
+        "DOB": "15/03/1992",
+        "gender" : "Female",
+        "upn": "@1234",
+        "type": "Online",
+        "address":
+        {
+            "addressType": "Home",
+            "streetAddress": "Street 8",
+            "suite": "Suit 8",
+            "city": "Pune",
+            "country": "India",
+            "state": "Maharashtra",
+            "postalCode": "411088"
+        }
+    },
+
+    {
+        "firstName": "Aman",
+        "lastName":  "Shrivastav",
+        "DOB": "29/11/1992",
+        "gender" : "Male",
+        "upn": "@1234",
+        "type": "Online",
+        "address":
+        {
+            "addressType": "Home",
+            "streetAddress": "Street 9",
+            "suite": "Suit 9",
+            "city": "Pune",
+            "country": "India",
+            "state": "Maharashtra",
+            "postalCode": "411048"
+        }
+    },
+
+    {
+        "firstName": "Neha",
+        "lastName":  "Shrivastav",
+        "DOB": "24/05/1992",
+        "gender" : "Female",
+        "upn": "@1234",
+        "type": "Online",
+        "address":
+        {
+            "addressType": "Home",
+            "streetAddress": "Street 10",
+            "suite": "Suit 10",
+            "city": "Pune",
+            "country": "India",
+            "state": "Maharashtra",
+            "postalCode": "411058"
+        }
+    }
+
+]
+}
+
+

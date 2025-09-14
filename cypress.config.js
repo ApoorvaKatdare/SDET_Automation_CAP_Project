@@ -2,6 +2,8 @@ const { defineConfig } = require('cypress');
 const mochawesome = require('mochawesome');
 
 module.exports = defineConfig({
+
+  //projectId: "mw44rv",
   e2e: {
 
     setupNodeEvents(on, config) {

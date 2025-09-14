@@ -68,7 +68,7 @@ describe('Public Repository Access', () => {
     const owner = 'ApoorvaTraining'; // Replace with your GitHub username
     const privateRepo = 'Invalid-Repo-Name'; // Replace with your private repository name
   
-    it.only('Should fail to access repository with expired token', () => {
+    it('Should fail to access repository with expired token', () => {
       cy.request({
         method: 'GET',
         url: `https://api.github.com/repos/${owner}/${privateRepo}`,

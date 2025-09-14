@@ -28,9 +28,11 @@ class GitHubPage {
     }
   
   
-    enterCredentials(email, password) {
-      cy.get('#login_field').type(email);
+    enterCredentials(username, password) {
+      cy.get('#login_field').type(username);
+      //console.log('Loaded username:', data.UserName);
       cy.get('#password').type(password);
+      //console.log('Loaded username:', data.password);
     }
   
     clickLogin() {
@@ -38,9 +40,17 @@ class GitHubPage {
     }
 
     VerifySigOut(){
-     cy.get('.Button-label > .avatar').click();
-     cy.xpath('//span[text()="Sign out"]').click();
-      //cy.get('.btn btn-sm m-0').click();
+     //cy.get('.Button-label > .avatar').click();
+     //cy.xpath('//span[text()="Sign out"]').click();
+
+     //Another approcha:
+       // Click on profile avatar button (not the img)
+       cy.get(".Button-label > .avatar").should('be.visible').click();
+
+     // Wait for menu and click "Sign out"
+       cy.contains('button, a', 'Sign out', { timeout: 10000 })
+         .should('be.visible')
+         .click();
     }
   
     verifyDashboard() {

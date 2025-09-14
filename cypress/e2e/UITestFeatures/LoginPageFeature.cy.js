@@ -1,13 +1,14 @@
 import GitHubPage from '../../support/GitHubPage';
+import data from '../../fixtures/example.json';
 
 describe('GitHub Login Test', () => {
 
     const githubPage = new GitHubPage();
 
-    it('Logs into GitHub', () => {
+    it.only('Logs into GitHub', () => {
         githubPage.visit();
         githubPage.clickSignIn();
-        githubPage.enterCredentials('apoorvatraining@gmail.com', 'Training#28');
+        githubPage.enterCredentials(data.username, data.Password);
         githubPage.clickLogin();
         githubPage.verifyDashboard();
 

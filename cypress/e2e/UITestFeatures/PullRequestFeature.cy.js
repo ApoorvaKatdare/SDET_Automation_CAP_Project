@@ -26,7 +26,7 @@ describe('Pull Request Workflow', () => {
 
     it('should View, review, and merge a pull request', () => {
 
-         pullreqpage = new PullRequestPage();
+        let pullreqpage = new PullRequestPage();
         // Step 1: Navigate to the Repository
         cy.visit(`https://github.com/ApoorvaTraining/${repoName}`); // Replace with your user/repo
 
@@ -57,7 +57,7 @@ describe('Pull Request Workflow', () => {
             const cleanText = text.replace(/\s+/g, ' ').trim();
 
             cy.log('Original text:', text);
-            cy.log("Trim text", cleanText);
+            cy.log("Trim text", cleanText); 
 
             expect(cleanText).to.equal("This pull request was created for automation testing.");
         });
@@ -89,9 +89,9 @@ describe('Pull Request Workflow', () => {
 
         // Step 5: Merge the Pull Request
        
-        pullreqpage.MergeRequest.click();
+        pullreqpage.MergeRequest().click();
         pullreqpage.CancelMerge().click();
-        pullreqpage.MergeRequest.click();
+        pullreqpage.MergeRequest().click();
         pullreqpage.ConfirmMerge().click();
         cy.log("Pull Request Merged Successfully.");
     });
